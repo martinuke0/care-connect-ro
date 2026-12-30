@@ -1,0 +1,43 @@
+import { Caregiver } from "./types";
+
+export const caregivers: Caregiver[] = [
+  {
+    id: "1",
+    name: "Maria Popescu",
+    city: "București",
+    rating: 4.9,
+    reviews: 47,
+    hourlyRate: 45,
+    skills: ["Companionship", "Shopping", "Medication reminders", "Light housekeeping"],
+    languages: ["Română", "English"],
+    verified: true,
+    bio: "Experiență 6 ani cu seniori. Calmă, punctuală, recomandată de familii din diaspora.",
+    available: true,
+  },
+  {
+    id: "2",
+    name: "Elena Ionescu",
+    city: "Cluj-Napoca",
+    rating: 4.8,
+    reviews: 32,
+    hourlyRate: 40,
+    skills: ["Medical accompaniment", "Companionship", "Cooking", "Shopping"],
+    languages: ["Română"],
+    verified: true,
+    bio: "Asistent medical pensionat. Foarte grijulie și experimentată.",
+    available: true,
+  },
+  {
+    id: "3",
+    name: "Ana Dumitrescu",
+    city: "Timișoara",
+    rating: 4.7,
+    reviews: 28,
+    hourlyRate: 38,
+    skills: ["Companionship", "Light housekeeping", "Errands"],
+    languages: ["Română", "German"],
+    verified: true,
+    bio: "Disponibilă pentru vizite regulate. Familii mulțumite.",
+    available: false,
+  },
+];
